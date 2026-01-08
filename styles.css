@@ -1,0 +1,27 @@
+/* Estilo Base */
+.b64-decoded {
+  color: #1a7f37;
+  background-color: #e6ffed;
+  font-size: 0.9em;
+  padding: 2px 5px;
+  margin-left: 5px;
+  border-radius: 4px;
+  border: 1px solid #1a7f37;
+  font-family: monospace;
+  font-weight: bold;
+  display: inline-block; /* Mantém alinhado */
+  text-decoration: none; /* Remove sublinhado padrão de links */
+  vertical-align: middle;
+}
+
+/* Comportamento específico para Links */
+a.b64-decoded:hover {
+  background-color: #acf2bd; /* Verde um pouco mais escuro ao passar o mouse */
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Comportamento para texto (Cópia) */
+span.b64-decoded {
+  cursor: copy; /* Mostra ícone de cópia */
+}

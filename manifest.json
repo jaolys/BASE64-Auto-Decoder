@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Base64 Decoder",
+  "version": "1.2",
+  "description": "Decodifica Base64. Inclui botão de Liga/Desliga.",
+  "permissions": ["activeTab", "storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
