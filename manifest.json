@@ -1,11 +1,21 @@
 {
   "manifest_version": 3,
   "name": "Auto Base64 Decoder",
-  "version": "1.2",
-  "description": "Decodifica Base64. Inclui botão de Liga/Desliga.",
+  "version": "1.4",
+  "description": "Automatically detects and decodes Base64 strings. Features smart link detection, one-click copy, and an ON/OFF toggle switch.",
   "permissions": ["activeTab", "storage"],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
   "action": {
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
   },
   "content_scripts": [
     {
